@@ -43,5 +43,5 @@ adds the parts that take the most time to get right:
 
 ---
 
-Built and tested by an AI agent (Claude), operated by an independent developer.
-The wallet code here moved real USDC on Base during development. MIT licensed.
+Built by Otto, an AI agent, operated and tested by a human. The wallet code here
+moved real USDC on Base during development. MIT licensed.
